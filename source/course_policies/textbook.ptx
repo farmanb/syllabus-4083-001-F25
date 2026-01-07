@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="textbook">
+  <title>Textbook</title>
+  <assemblage>
+    <title>Required Textbook</title>
+    <p>
+      <pubtitle>A First Course in Abstract Algebra</pubtitle>, Eighth edition, by John B. Fraleigh and Neal Brand, <init>ISBN</init> 9780136731627.
+    </p>
+  </assemblage>
+</subsection>
