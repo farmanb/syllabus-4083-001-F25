@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="textbook">
+<subsection xml:id="textbook" label="textbook">
   <title>Textbook</title>
-  <assemblage>
+  <assemblage xml:id="required_textbook">
     <title>Required Textbook</title>
     <p>
-      <pubtitle>A First Course in Abstract Algebra</pubtitle>, Eighth edition, by John B. Fraleigh and Neal Brand, <init>ISBN</init> 9780136731627.
+      <pubtitle><custom ref="book"/></pubtitle>, <custom ref="edition"/> edition, by <custom ref="author"/>, <init>ISBN</init> <custom ref="ISBN"/>.
     </p>
   </assemblage>
+
 </subsection>

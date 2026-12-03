@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="homework" label="homework" component="homework">
+  <title>Homework</title>
+  <p>
+    Homework will be assigned regularly.
+    The problems are chosen to highlight the core concepts from the material.
+    Mastery of these homework sets serves as a good indicator for performance on assessments.
+    As such, you should ensure that you fully understand the material on these homework sets; that is, upon completion of the homework set, you should be capable of completing similar problems without the aid of the text, a computer, or any other tools not available during an exam.
+  </p>
+</subsection>

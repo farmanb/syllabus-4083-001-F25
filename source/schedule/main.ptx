@@ -1,22 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
-<section xml:id="schedule" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="schedule" label="schedule">
   <title>Schedule</title>
-  <xi:include href="week01.ptx"/>
-  <xi:include href="week02.ptx"/>
-  <xi:include href="week03.ptx"/>
-  <xi:include href="week04.ptx"/>
-  <xi:include href="week05.ptx"/>
-  <xi:include href="week06.ptx"/>
-  <xi:include href="week07.ptx"/>
-  <xi:include href="week08.ptx"/>
-  <xi:include href="week09.ptx"/>
-  <xi:include href="week10.ptx"/>
-  <xi:include href="week11.ptx"/>
-  <conclusion>
-    <warning>
-      <p>
-	The instructor reserves the right to modify the schedule as needed.
-      </p>
-    </warning>
-  </conclusion>
+  <table xml:id="schedule-table">
+    <title>Weekly Schedule (the instructor reserves the right to modify the schedule as needed)</title>
+    <tabular width="100%" halign="left" valign="top" top="minor">
+      <col width="17%"/>
+      <col width="83%"/>
+      <row header="yes" bottom="medium">
+        <cell>Date</cell>
+        <cell>Topic</cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Sep 5</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-binary_operations.html">Binary Operations</url>: Associativity, Identity, Inverses, Commutativity</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Sep 8</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-groups.html">Groups</url>: Axioms, Elementary Properties</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Sep 10</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-morphisms_of_groups.html">Morphisms of Groups</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Sep 12</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-abelian_examples.html">Abelian Examples</url>: Integers Modulo <m>n</m></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Sep 15</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-abelian_examples.html">Abelian Examples</url>: Roots of Unity</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Sep 17</cell>
+        <cell>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-nonabelian_examples.html">Nonabelian Examples</url>: Symmetric Groups</line>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-subgroups.html">Subgroups</url>: Definition, Examples</line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Sep 19</cell>
+        <cell>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-subgroups.html">Subgroups</url>: Images and Preimages, Kernels, Subgroup Criterion</line>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-cyclic_groups.html">Cyclic Groups</url>: Integer Powers of Group Elements, Cyclic Groups and Subgroups, Basic Examples</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Sep 22</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-cyclic_groups.html">Cyclic Groups</url>: Classification of Cyclic Groups</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Sep 24</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-cyclic_groups.html">Cyclic Groups</url>: Subgroups of Cyclic Groups</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Sep 26</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-groups_of_permutations.html">Groups of Permutations</url>: Cayley's Theorem</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Sep 29</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-finitely_generated_abelian_groups.html">Finitely Generated Abelian Groups</url>: Products of Groups</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Oct 1</cell>
+        <cell><p>Review</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Oct 3</cell>
+        <cell><p><alert>Exam 1</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Oct 6</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-cosets_and_the_theorem_of_lagrange.html">Cosets and the Theorem of Lagrange</url>: Left/Right Equivalence Modulo a Subgroup, Left and Right Cosets, Lagrange's Theorem, Index of a Subgroup, Left/Right Cosets and Kernels</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Oct 8</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-factor_groups.html">Factor Groups</url>: Normal Subgroups, Quotients</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Oct 10</cell>
+        <cell>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-factor_groups.html">Factor Groups</url>: Universal Mapping Property for Quotients, First Isomorphism Theorem for Groups</line>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-factor-group_computations_and_simple_groups.html">Factor-Group Computations and Simple Groups</url>: Examples</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Oct 13</cell>
+        <cell>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-factor-group_computations_and_simple_groups.html">Factor-Group Computations and Simple Groups</url>: Examples</line>
+          <line><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-rings_and_fields.html">Rings and Fields</url>: Rings, Morphisms of Rings</line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Oct 15</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-rings_and_fields.html">Rings and Fields</url>: Basic Examples, Basic Properties of Rings</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Oct 17</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-rings_and_fields.html">Rings and Fields</url>: Units, Groups of Units</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Oct 20</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-rings_and_fields.html">Rings and Fields</url>: Fields, Subrings and Subfields</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Oct 22</cell>
+        <cell><p>Review</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Oct 24</cell>
+        <cell><p><alert>Exam 2</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Oct 27</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-integral_domains.html">Integral Domains</url>: Definition, Zero Divisors, Cancellation, Characteristic</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Oct 29</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-rings_of_polynomials.html">Rings of Polynomials</url>: Roots of Polynomials, Evaluation Homomorphism for Fields</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Oct 31</cell>
+        <cell><p><alert>Class Cancelled by Provost</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Nov 3</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-homomorphisms_and_factor_rings.html">Homomorphisms and Factor Rings</url>: Ideals, Quotient Rings, Universal Mapping Property for Quotients (Reprise), First Isomorphism Theorem for Rings</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Nov 5</cell>
+        <cell><p><url href="https://www.blakefarman.phd/4083-F25/notes/chapter-prime_and_maximal_ideals.html">Prime and Maximal Ideals</url>: Prime Ideals, Maximal Ideals</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Nov 7</cell>
+        <cell><p>Review</p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Nov 10</cell>
+        <cell><p>Review</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Wed, Nov 12</cell>
+        <cell><p><alert>Final Exam</alert></p></cell>
+      </row>
+    </tabular>
+  </table>
 </section>

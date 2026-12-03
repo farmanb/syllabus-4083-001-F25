@@ -1,4 +1,5 @@
-<subsection xml:id="contact_method">
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="contact_method" label="contact_method">
   <title>Preferred Method of Communication</title>
     <p>
       The best way to communicate with me during the semester is through email.
